@@ -18,8 +18,8 @@ importers:
         specifier: 19.1.1
         version: 19.1.1(react@19.3.1)
       stripe:
-        specifier: 23.1.0
-        version: 23.1.0(@types/node@26.6.11)
+        specifier: 23.2.0
+        version: 23.2.0(@types/node@26.6.11)
     devDependencies:
       '@tailwindcss/postcss':
         specifier: ^4.3.5
@@ -686,8 +686,8 @@ packages:
     resolution: {integrity: sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==}
     engines: {node: '>=0.10.0'}
 
-  stripe@23.1.0:
-    resolution: {integrity: sha512-fVUfMSfTPoukfoV//MUKAx2+YxyKmYaYtnAL9VkfnHfaPNQylFdWZMD+zgUFerI8rjbaiER8Vzj2XEUQ2AhAsQ==}
+  stripe@23.2.0:
+    resolution: {integrity: sha512-0W0J4yA9qFO2rnF61v8Y62OiO2SmAR+Cv04VJaFUMpCxiq8lG5bxEYbeSMSpMDR9ofFZGd+Z/iUIgSFbOolmUw==}
     engines: {node: '>=20'}
     peerDependencies:
       '@types/node': '>=20'
@@ -1192,7 +1192,7 @@ snapshots:
 
   source-map-js@1.2.2: {}
 
-  stripe@23.1.0(@types/node@26.6.11):
+  stripe@23.2.0(@types/node@26.6.11):
     optionalDependencies:
       '@types/node': 26.6.11
 

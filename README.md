@@ -9,11 +9,10 @@ photography, mono labels, and one bright spot of teal. It is *inspired by* the
 minimal direct-to-consumer language of sites like Yeezy.com; no proprietary
 code, copy, or assets from that site are used.
 
-<!-- live-links -->
-**Project page:** [gitguy268.github.io/blacklabspots-storefront](https://gitguy268.github.io/blacklabspots-storefront/)
-<!-- /live-links -->
+![The home page of the storefront](docs/screenshot.jpg)
 
-<!-- run-steps:start -->
+**Project page:** [gitguy268.github.io/blacklabspots-storefront](https://gitguy268.github.io/blacklabspots-storefront/)
+
 ## Run it locally, step by step
 
 1. **Install [Node.js](https://nodejs.org) 22** or newer and [pnpm](https://pnpm.io/installation).
@@ -39,7 +38,6 @@ code, copy, or assets from that site are used.
    ```
 
 5. **Open <http://localhost:3000/>.** Without Stripe keys the checkout runs in preview mode and charges nobody.
-<!-- run-steps:end -->
 
 ## Stack
 
